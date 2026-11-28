@@ -1,0 +1,6 @@
+{
+  "name": "بوابة مغسلة السيارات ونقطة البيع",
+  "description": "نظام متكامل لإدارة مغسلة السيارات والمخزون ونقطة البيع وفريق العمل مع كود Python Tkinter الكامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
